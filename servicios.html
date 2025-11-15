@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HogAR - Servicios</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white shadow-md p-5 flex items-center justify-between sticky top-0 z-50">
+    <!-- Logo -->
+    <a href="index.html" class="text-2xl font-bold text-gray-800">HogAR</a>
+
+    <!-- Menú simple sin hamburguesa -->
+    <ul class="flex space-x-8 font-semibold text-gray-800">
+      <li><a href="index.html" class="hover:text-gray-500">Home</a></li>
+      <li><a href="galeria.html" class="hover:text-gray-500">Galería</a></li>
+      <li><a href="productos.html" class="hover:text-gray-500">Productos</a></li>
+      <li><a href="Servicios.html" class="hover:text-gray-500">Servicios</a></li>
+      <li><a href="contactos.html" class="hover:text-gray-500">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="relative h-72 flex items-center justify-center bg-cover bg-center" style="background-image: url('img/servicios-hero.jpg');">
+    <div class="bg-black bg-opacity-50 w-full h-full absolute"></div>
+    <h1 class="relative text-4xl md:text-5xl text-white font-bold tracking-wide" data-aos="fade-up">Nuestros Servicios</h1>
+  </header>
+
+  <!-- SERVICIOS -->
+  <main class="p-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
+
+    <div class="p-6 bg-white rounded-2xl shadow-lg" data-aos="fade-up">
+      <h3 class="text-2xl font-bold mb-3">Diseño de Interiores Integral</h3>
+      <p>Transformamos tus espacios con un diseño completo que combina estética, funcionalidad y tu estilo personal. Incluye moodboards, planos y renders 3D.</p>
+    </div>
+
+    <div class="p-6 bg-white rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+      <h3 class="text-2xl font-bold mb-3">Asesorías de Decoración</h3>
+      <p>Te ayudamos a elegir colores, muebles, iluminación y distribución para renovar tu hogar sin reformas complejas.</p>
+    </div>
+
+    <div class="p-6 bg-white rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+      <h3 class="text-2xl font-bold mb-3">Reformas y Remodelaciones</h3>
+      <p>Planificación completa y supervisión de obras para transformar tus espacios con calidad y estilo.</p>
+    </div>
+
+    <div class="p-6 bg-white rounded-2xl shadow-lg" data-aos="fade-up">
+      <h3 class="text-2xl font-bold mb-3">Servicio de Iluminación</h3>
+      <p>Diseñamos iluminación técnica y decorativa para mejorar la atmósfera y funcionalidad de cada ambiente.</p>
+    </div>
+
+    <div class="p-6 bg-white rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+      <h3 class="text-2xl font-bold mb-3">Selección de Mobiliario</h3>
+      <p>Te guiamos para elegir muebles, lámparas y adornos que encajen con tu estilo y presupuesto.</p>
+    </div>
+
+    <div class="p-6 bg-white rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+      <h3 class="text-2xl font-bold mb-3">Renderizados 3D</h3>
+      <p>Visualizá el resultado final de tu proyecto con imágenes 3D realistas antes de ejecutarlo.</p>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center p-6 bg-gray-800 text-white mt-10">
+    <p>© 2025 HogAR - Diseño de Interiores</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
